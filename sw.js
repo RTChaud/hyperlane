@@ -1,5 +1,5 @@
 // Bump CACHE_VERSION whenever you change any file, so the Home Screen app picks up the update.
-const CACHE_VERSION = "hyperlane-v2";
+const CACHE_VERSION = "hyperlane-v3";
 
 const ASSETS = [
   "./",
