@@ -10,7 +10,7 @@ manifest.webmanifest    app name, icons, standalone display
 sw.js                   service worker (offline cache)
 css/styles.css
 js/app.js
-icons/                  180 (Apple touch), 192, 512
+icons/icon.png          app icon (1254×1254)
 ```
 
 ## Updating

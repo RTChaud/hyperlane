@@ -1,5 +1,5 @@
 // Bump CACHE_VERSION whenever you change any file, so the Home Screen app picks up the update.
-const CACHE_VERSION = "hyperlane-v1";
+const CACHE_VERSION = "hyperlane-v2";
 
 const ASSETS = [
   "./",
@@ -7,9 +7,7 @@ const ASSETS = [
   "manifest.webmanifest",
   "css/styles.css",
   "js/app.js",
-  "icons/icon-180.png",
-  "icons/icon-192.png",
-  "icons/icon-512.png"
+  "icons/icon.png"
 ];
 
 self.addEventListener("install", (event) => {
