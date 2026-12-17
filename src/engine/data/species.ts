@@ -1,0 +1,17 @@
+export const SPECIES: readonly string[] = [
+  'Wookiees',
+  'Gungans',
+  'Ewoks',
+  'Jawas',
+  'Tusken Raiders',
+  'Hutts',
+  "Twi'leks",
+  'Zabraks',
+  'Mon Calamari',
+  'Geonosians',
+  'Kaminoans',
+  'Neimoidians',
+  'Rodians',
+  'Trandoshans',
+  'Togrutas',
+];

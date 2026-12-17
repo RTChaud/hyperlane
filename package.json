@@ -1,0 +1,21 @@
+{
+  "name": "hyperlane",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hyperlane — a mobile-first, turn-based interstellar strategy game (PWA).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node scripts/test.mjs",
+    "dev": "node scripts/build.mjs --watch"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "typescript": "6.0.3"
+  }
+}

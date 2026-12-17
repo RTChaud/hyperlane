@@ -2,40 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <title>Hyperlane</title>
-  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Hyperlane — turn-based interstellar strategy.">
+  <meta name="theme-color" content="#070b16">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Hyperlane">
+  <meta name="format-detection" content="telephone=no">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/icon.png">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="icons/icon.png">
+  <link rel="stylesheet" href="assets/app.css?v=bf8782253a">
+  <style>html,body{background:#03050b}</style>
 </head>
 <body>
-  <header class="top">
-    <h1>Hyperlane</h1>
-    <span class="version" id="version"></span>
-  </header>
-
-  <main>
-    <section class="card">
-      <h2>It works 🚀</h2>
-      <p>This is a placeholder app, built and deployed from scratch. Swap this out for the real thing.</p>
-    </section>
-
-    <section class="card">
-      <h2>Tap counter</h2>
-      <p class="count" id="count">0</p>
-      <div class="row">
-        <button id="inc">+1</button>
-        <button id="reset" class="ghost">Reset</button>
-      </div>
-      <p class="hint">Saved on this device, so it survives closing the app.</p>
-    </section>
-  </main>
-
-  <script src="js/app.js"></script>
+  <div id="root"></div>
+  <noscript>Hyperlane needs JavaScript.</noscript>
+  <script type="module" src="assets/app.js?v=bf8782253a"></script>
 </body>
 </html>

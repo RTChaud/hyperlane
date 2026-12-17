@@ -1,0 +1,14 @@
+{
+  "name": "Hyperlane",
+  "short_name": "Hyperlane",
+  "description": "Turn-based interstellar strategy.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#03050b",
+  "theme_color": "#070b16",
+  "icons": [
+    { "src": "icons/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
